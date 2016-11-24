@@ -1,6 +1,6 @@
 ##### Install RPi.GPIO package
 For pip,
-`sudo pip install rpi.gpio`
+`sudo pip install rpi.gpio`.
 For apt,
 `sudo apt-get install python-rpi.gpio`
 
